@@ -1,0 +1,8 @@
+{
+  "name": "Ace CBT",
+  "description": "Practice Smart. Score Higher. A modern Computer-Based Test and exam preparation platform for secondary school students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
